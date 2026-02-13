@@ -1,0 +1,17 @@
+flask
+flask-cors
+pypdf
+pdfplumber
+python-docx
+pandas
+openpyxl
+python-dotenv
+tiktoken
+openai
+langchain
+langchain-community
+pytesseract
+Pillow
+mistralai
+faiss-cpu
+numpy
